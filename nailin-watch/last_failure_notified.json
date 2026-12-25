@@ -1,6 +1,6 @@
 {
   "last_http_status": 403,
-  "last_failure_at": "2026-12-24T10:36:32Z",
-  "last_notified_at": "2026-12-24T06:36:10Z",
-  "note": "minkusu.jp returned HTTP 403 Forbidden (AWS WAF/ELB) to the session fetch; state.json has not advanced since 2026-10-16, so this check has likely been failing since then. Not a task-logic error: per routine instructions, state.json is left untouched and no ntfy alert is sent on HTTP error. This file only tracks when the user was last pinged about the outage, to avoid repeat notifications every run. Outage still ongoing as of this check (~4h since last user notification); holding off on a new ntfy ping until the gap is larger or something changes."
+  "last_failure_at": "2026-12-25T03:06:18Z",
+  "last_notified_at": "2026-12-25T03:06:18Z",
+  "note": "minkusu.jp returned HTTP 403 Forbidden (AWS WAF/ELB, Server: awselb/2.0) to the session fetch; state.json has not advanced since 2026-10-16, so this check has likely been failing since then (~2.5 months). Not a task-logic error: per routine instructions, state.json is left untouched and no ntfy alert is sent on HTTP error. This file only tracks when the user was last pinged about the outage, to avoid repeat notifications every run. Sent a new notification this run since the gap since the last one (2026-12-24T06:36:10Z) had grown to ~20.5h and the outage is long-running; also note a ~16.5h gap in nailin-watch commits before this run (2026-12-24T10:36Z to now), suggesting the routine may not have fired on schedule for part of that window."
 }
