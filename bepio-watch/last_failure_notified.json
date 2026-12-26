@@ -1,6 +1,6 @@
 {
   "last_http_status": 403,
-  "last_failure_at": "2026-12-26T07:47:16Z",
+  "last_failure_at": "2026-12-26T08:46:56Z",
   "last_notified_at": "2026-12-25T10:16:10Z",
-  "note": "minkusu.jp still returning HTTP 403 Forbidden (AWS ELB/WAF) to both session-cookie and search API requests. state.json has not advanced since 2026-10-15, so this check has likely been failing since then (~2.5 months). Not a task-logic error: per routine instructions, state.json is left untouched and no ntfy alert is sent on HTTP error. This file only tracks when the user was last pinged about the outage (via PushNotification) to avoid repeat notifications every run. No new push sent this run: last_notified_at for bepio is ~21.5h ago, still under the roughly once-a-day re-notify cadence this and the sibling nailin-watch routine have settled into; re-notify once the gap grows larger (close to 24h)."
+  "note": "minkusu.jp still returning HTTP 403 Forbidden (AWS ELB/WAF) to both session-cookie and search API requests. state.json has not advanced since 2026-10-15, so this check has likely been failing since then (~2.5 months). Not a task-logic error: per routine instructions, state.json is left untouched and no ntfy alert is sent on HTTP error. This file only tracks when the user was last pinged about the outage (via PushNotification) to avoid repeat notifications every run. No new push sent this run: last_notified_at for bepio is ~22.5h ago, still under the roughly once-a-day re-notify cadence this and the sibling nailin-watch routine have settled into; re-notify once the gap grows larger (close to 24h)."
 }
