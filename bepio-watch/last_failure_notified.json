@@ -1,6 +1,6 @@
 {
   "last_http_status": 403,
-  "last_failure_at": "2026-12-28T05:15:00Z",
+  "last_failure_at": "2026-12-28T06:15:00Z",
   "last_notified_at": "2026-12-26T10:47:25Z",
-  "note": "minkusu.jp still returning HTTP 403 Forbidden (AWS ELB/WAF) to both the session-cookie fetch and the search API POST. state.json unchanged since 2026-10-15 per routine instructions (no update, no ntfy alert on HTTP error). Did NOT send a PushNotification this run: the sibling nailin-watch routine already pushed a notification about this exact same minkusu.jp WAF outage only ~2h10m earlier (nailin-watch/last_failure_notified.json last_notified_at=2026-12-28T03:05:00Z), well under the ~20h re-notify cadence used by prior runs for this long-running outage. Re-notifying now would be redundant. last_notified_at is left unchanged so the next run's gap calculation still reflects time since the last real push to the user specifically from this routine."
+  "note": "minkusu.jp still returning HTTP 403 Forbidden (AWS ELB/WAF) to both the session-cookie fetch and the search API POST. state.json unchanged since 2026-10-15 per routine instructions (no update, no ntfy alert on HTTP error). Did NOT send a PushNotification this run: the sibling nailin-watch routine already pushed a notification about this exact same minkusu.jp WAF outage only ~3h10m earlier (nailin-watch/last_failure_notified.json last_notified_at=2026-12-28T03:05:00Z), well under the ~20h re-notify cadence used by prior runs for this long-running outage. Re-notifying now would be redundant. last_notified_at is left unchanged so the next run's gap calculation still reflects time since the last real push to the user specifically from this routine."
 }
