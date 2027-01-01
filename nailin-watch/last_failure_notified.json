@@ -1,6 +1,6 @@
 {
   "last_http_status": 403,
-  "last_failure_at": "2026-12-31T10:35:00Z",
-  "last_notified_at": "2026-12-31T02:36:00Z",
-  "note": "minkusu.jp still returning HTTP 403 Forbidden (AWS ELB/WAF) to the session-cookie fetch. state.json unchanged since 2026-10-16 per routine instructions (no update, no ntfy alert on HTTP error). No push notification this run: last one was ~8h ago (2026-12-31T02:36:00Z), still inside the ~24h re-notify cadence used by prior runs for this ongoing multi-day outage."
+  "last_failure_at": "2027-01-01T03:05:00Z",
+  "last_notified_at": "2027-01-01T03:05:00Z",
+  "note": "minkusu.jp still returning HTTP 403 Forbidden (AWS ELB/WAF) to the session-cookie fetch. Outage ongoing since ~2026-12-23 (9th day). state.json unchanged since 2026-10-16 per routine instructions (no update, no ntfy alert on HTTP error). Push notification sent this run: last one was ~24.5h ago (2026-12-31T02:36:00Z), past the ~24h re-notify cadence used by prior runs for this ongoing multi-day outage."
 }
